@@ -42,5 +42,6 @@
   <roles>Role.ПолныеПрава</roles>
   <catalogs>Catalog.Контрагент</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Производители</catalogs>
   <documents>Document.ПоступлениеТоваров</documents>
 </mdclass:Configuration>
