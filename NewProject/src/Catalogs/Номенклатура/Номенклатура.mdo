@@ -65,6 +65,24 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="72ff1434-8bfe-42a9-8009-73c986061e86">
+    <name>НаименованиеДляСайта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наименование для сайта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>30</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="73826661-c964-435f-8f55-c7afd59a554a">
     <name>ФормаЭлемента</name>
     <synonym>
